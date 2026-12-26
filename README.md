@@ -9,6 +9,8 @@
 <a href="https://github.com/Abdullah-Saleem-141/Abdullah-Saleem-141/discussions/1"><img alt="Guestbook" src="https://img.shields.io/badge/Guestbook-5041A0?style=for-the-badge"></a>
 </p>
 
+<img align="right" width="32%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/neural-robot.svg" alt="A robot programming at a laptop beneath a glowing neural network">
+
 Hi, I’m **Abdullah Saleem**, a computer science student at COMSATS Lahore. I’m working toward a career in AI and software engineering. My interests include machine learning, computer vision and full-stack web development.
 
 Outside the classroom, I lead marketing for the MLSA student community and help organize campus technology events.
@@ -26,6 +28,8 @@ class AbdullahSaleem:
 ```
 
 </details>
+
+<br clear="both">
 
 ## Projects
 
