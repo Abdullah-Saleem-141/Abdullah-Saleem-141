@@ -1,9 +1,6 @@
-<h1 align="center">Abdullah Saleem</h1>
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1400&color=139D96&center=true&vCenter=true&width=620&lines=Machine+learning+with+Python;Full-stack+development+with+JavaScript;Algorithm+visualization+with+Java" alt="Machine learning · Full-stack development · Algorithms">
-<br>
-<strong>BS Computer Science · COMSATS University Islamabad, Lahore Campus · 2028</strong>
-</p>
+<a id="top"></a>
+<img width="100%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/abdullah.svg" alt="Abdullah Saleem · Computer Science at COMSATS Lahore · Machine learning and full-stack development">
+
 <p align="center">
 <a href="#projects"><img alt="Projects" src="https://img.shields.io/badge/Projects-0F766E?style=for-the-badge"></a>
 <a href="#certificates"><img alt="Certificates" src="https://img.shields.io/badge/Certificates-2563AB?style=for-the-badge"></a>
@@ -14,6 +11,20 @@
 Hi, I’m **Abdullah Saleem**, a computer science student at COMSATS Lahore. I’m working toward a career in AI and software engineering. My interests include machine learning, computer vision and full-stack web development.
 
 Outside the classroom, I lead marketing for the MLSA student community and help organize campus technology events.
+
+<details>
+<summary><strong>~/abdullah $ whoami</strong> · Open my Python profile</summary>
+
+```python
+class AbdullahSaleem:
+    location = "Lahore, Pakistan"
+    degree = "BS Computer Science, COMSATS Lahore"
+    graduation = 2028
+    interests = ["Machine learning", "Computer vision", "Web development"]
+    community = "Marketing Director at MLSA"
+```
+
+</details>
 
 ## Projects
 
@@ -73,6 +84,10 @@ I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 **Web & databases** &nbsp; `JavaScript` `Node.js` `Express` `MongoDB` `SQL`  
 **Software development** &nbsp; `Java` `C++` `JavaFX` `Git`
 
+## GitHub activity
+
+[![Animated contribution calendar with a green snake following active days](https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/activity.svg)](https://github.com/Abdullah-Saleem-141#js-contribution-activity)
+
 <details>
 <summary><strong>Explore my GitHub activity</strong></summary>
 
@@ -83,3 +98,11 @@ I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 <p align="center">
 <a href="https://github.com/Abdullah-Saleem-141?tab=repositories"><strong>Browse public repositories →</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/abdullah-saleem-141-/">Connect on LinkedIn</a>
 </p>
+
+### Ask me about
+
+Reproducing ML research, building REST APIs with Express or organizing student events at COMSATS Lahore.
+
+[Email me](mailto:abdullah.saleem20202@gmail.com) · [Instagram](https://www.instagram.com/abdullah__.saleem__/) · [X](https://x.com/Abdullah12177)
+
+[![Back to top](https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/footer.svg)](#top)
