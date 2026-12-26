@@ -58,17 +58,116 @@ jobs:
           days={}
           url='https://github.com/users/Abdullah-Saleem-141/contributions'
           Grid().feed(urllib.request.urlopen(url,timeout=25).read().decode())
-          svg=build(days)
-          api='https://api.github.com/repos/Abdullah-Saleem-141/Abdullah-Saleem-141/contents/assets/activity.svg'
-          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'}
-          try:
-              previous=json.load(urllib.request.urlopen(urllib.request.Request(api,headers=headers),timeout=20))
-          except urllib.error.HTTPError as error:
-              if error.code!=404: raise
-              previous={'content':''}
-          if base64.b64decode(previous['content'])!=svg.encode():
-              body=dict(message='Refresh public activity calendar',content=base64.b64encode(svg.encode()).decode())
-              if 'sha' in previous: body['sha']=previous['sha']
-              req=urllib.request.Request(api,json.dumps(body).encode(),headers,method='PUT')
-              urllib.request.urlopen(req,timeout=25).close()
+          from collections import Counter
+          from html import escape
+          from urllib.parse import quote
+          from itertools import groupby
+          
+          def public(path):
+              req=urllib.request.Request('https://api.github.com/'+path,headers={'User-Agent':'public-profile-calendar'})
+              with urllib.request.urlopen(req,timeout=15) as response:
+                  return json.load(response)
+          
+          def statistics():
+              user='Abdullah-Saleem-141'
+              repos=[]
+              for page in range(1,11):
+                  batch=public(f'users/{user}/repos?type=owner&per_page=100&page={page}')
+                  repos.extend(r for r in batch if not r['private'] and not r['fork'] and r['owner']['login']==user)
+                  if len(batch)<100: break
+              counts=Counter()
+              for repo in repos:
+                  counts.update(public('repos/'+user+'/'+quote(repo['name'],safe='')+'/languages'))
+              if not counts: raise ValueError('No public language statistics')
+              return len(repos), counts
+          
+          def dashboard(days,repos,counts):
+              end=max(days)
+              dates=[end-datetime.timedelta(days=i) for i in reversed(range(365))]
+              levels=[days[d] for d in dates]
+              flags=[v>0 for v in levels]
+              active=sum(flags)
+              longest=max([len(list(g)) for v,g in groupby(flags) if v] or [0])
+              streak=0
+              for flag in reversed(flags):
+                  if not flag: break
+                  streak+=1
+              weeks=[sum(flags[i:i+7]) for i in range(1,365,7)]
+              palette=['#58e1fd','#ad91ff','#91f7a2','#ffbc70','#ff8ac7','#7184ae']
+              cyan,violet,mint=palette[:3]
+              muted='#a5b6d5'
+              out=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 724" role="img" aria-label="Annual GitHub activity, public languages and personal milestones">',
+                   '<style>text{font-family:Arial,sans-serif}.trace{stroke-dasharray:1400;animation:draw 2s ease-out}@keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style>',
+                   '<rect width="1000" height="724" rx="22" fill="#090f23"/>']
+              add=out.append
+              def label(x,y,value,size=18,color=muted,weight=400,anchor='start'):
+                  add(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{color}">{escape(str(value))}</text>')
+              def card(x,y,w,h):
+                  add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="#111c36" stroke="#263654"/>')
+              label(28,41,'GITHUB  /  365 DAYS',20,cyan,700)
+              label(970,41,end.isoformat(),18,muted,400,'end')
+              for i,(title,n,color) in enumerate([('Active days',active,cyan),('Current streak',streak,violet),('Longest streak',longest,mint),('Public repos',repos,cyan)]):
+                  x=24+241*i
+                  card(x,62,229,108)
+                  label(x+20,96,title,19)
+                  label(x+20,146,n,40,color,700)
+                  if i in (1,2): label(x+26+len(str(n))*23,144,'day' if n==1 else 'days')
+              card(24,186,468,205)
+              label(44,220,'Active days per week',22,'white',700)
+              points=' '.join(f'{46+i*8.3:.1f},{350-v*15}' for i,v in enumerate(weeks))
+              add(f'<polygon points="46,351 {points} 469,351" fill="#1b3851"/><polyline class="trace" points="{points}" stroke="{cyan}" stroke-width="3" stroke-linejoin="round" fill="none"/>')
+              label(45,377,'52 weeks ago',16)
+              label(470,377,'Latest',16,muted,400,'end')
+              card(508,186,468,205)
+              label(528,220,'Languages by code size',22,'white',700)
+              items=counts.most_common()
+              if len(items)>6: items=items[:5]+[('Other',sum(n for _,n in items[5:]))]
+              total=sum(counts.values())
+              x=529
+              for i,(name,n) in enumerate(items):
+                  w=425*n/total
+                  add(f'<rect x="{x:.2f}" y="241" width="{w:.2f}" height="13" fill="{palette[i]}"/>')
+                  x+=w
+                  u=529+220*(i//3)
+                  y=289+37*(i%3)
+                  label(u,y,name[:12],17,palette[i],700)
+                  label(u+200,y,f'{100*n/total:.1f}%',17,'white',400,'end')
+              label(30,432,'Contribution intensity',22,'white',700)
+              label(966,432,'Low  →  High',17,muted,400,'end')
+              start=end-datetime.timedelta(days=364+(end.weekday()+1)%7)
+              for j in range(7):
+                  for i in range(53):
+                      day=start+datetime.timedelta(days=7*i+j)
+                      if day<dates[0] or day>end: continue
+                      v=days[day]
+                      x=94+i*16.5-j*9
+                      y=507+j*13-v*13
+                      shade=['#293751','#5c56b7','#ad83ff','#4fd5ff','#92ffb3'][v]
+                      h=v*13+3
+                      add(f'<path fill="{shade}" d="M{x} {y}l10 -6 8 6 -10 6z"/>' )
+                      if v:
+                          add(f'<path fill="#366988" d="M{x} {y}l8 6v{h}l-8 -6z"/><path fill="#244467" d="M{x+8} {y+6}l10 -6v{h}l-10 6z"/>')
+              label(28,640,'PERSONAL MILESTONES',16,muted,700)
+              for i,(caption,color) in enumerate([(f'{sum(v>0 for v in weeks)} active weeks',cyan),(f'{len(counts)} languages',violet),(f'Best week: {max(weeks)}/7 days',mint)]):
+                  x=29+321*i
+                  add(f'<path transform="translate({x} 661)" d="M7 0H31V9Q31 22 19 22T7 9ZM7 4H0Q0 15 9 15M31 4H38Q38 15 29 15M19 22V30M9 31H29" stroke="{color}" fill="none" stroke-width="3"/>')
+                  label(x+56,686,caption,21,'white',700)
+              return ''.join(out)+'</svg>'
+          
+          def publish(filename,svg):
+              api='https://api.github.com/repos/Abdullah-Saleem-141/Abdullah-Saleem-141/contents/assets/'+filename
+              headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'}
+              try:
+                  previous=json.load(urllib.request.urlopen(urllib.request.Request(api,headers=headers),timeout=20))
+              except urllib.error.HTTPError as error:
+                  if error.code!=404: raise
+                  previous={'content':''}
+              if base64.b64decode(previous['content'])!=svg.encode():
+                  body=dict(message='Refresh profile graphic: '+filename+'',content=base64.b64encode(svg.encode()).decode())
+                  if 'sha' in previous: body['sha']=previous['sha']
+                  req=urllib.request.Request(api,json.dumps(body).encode(),headers,method='PUT')
+                  urllib.request.urlopen(req,timeout=25).close()
+          
+          publish('activity.svg',build(days))
+          publish('dashboard.svg',dashboard(days,*statistics()))
           PY
