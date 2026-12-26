@@ -2,6 +2,7 @@
 <img width="100%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/abdullah.svg" alt="Abdullah Saleem · Computer Science at COMSATS Lahore · Machine learning and full-stack development">
 
 <p align="center">
+<a href="https://abdullahsaleem141.vercel.app"><img alt="Live portfolio" src="https://img.shields.io/badge/Portfolio-2459DB?style=for-the-badge"></a>
 <a href="#projects"><img alt="Projects" src="https://img.shields.io/badge/Projects-0F766E?style=for-the-badge"></a>
 <a href="#certificates"><img alt="Certificates" src="https://img.shields.io/badge/Certificates-2563AB?style=for-the-badge"></a>
 <a href="#leadership"><img alt="Leadership" src="https://img.shields.io/badge/Leadership-6845AD?style=for-the-badge"></a>
