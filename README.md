@@ -38,7 +38,8 @@ class AbdullahSaleem:
 | :--- | :--- | :--- |
 | [**Chronic kidney disease classification**](https://github.com/Abdullah-Saleem-141/CKD-Reproduction-Public) | Reproduced a published ML study and investigated why some results differed across 357 comparisons. | Python · scikit-learn · Flask |
 | [**Welly storefront**](https://github.com/Abdullah-Saleem-141/Web-Development-) | An online shop where users can browse products, sign in and place orders. | JavaScript · Express · MongoDB |
-| [**Maze Explorer**](https://github.com/Abdullah-Saleem-141/Maze-Explorer) | A visual comparison of breadth-first and depth-first search on a grid. | Java · JavaFX |
+| **T20 Cricket Prediction System** | Estimates each team’s chance of winning before the match using Elo ratings, recent form and venue history. | XGBoost · FastAPI · Streamlit |
+| [**Rent Management System**](https://github.com/Abdullah-Saleem-141/Rent-Management-System) | Designed to manage tenants and rental records across properties in a city, with charts for tracking rental finances. | Express · SQLite · Chart.js |
 | [**Hostel Complaint System**](https://github.com/Abdullah-Saleem-141/Hostel-Complain-System) | A shared portal where students submit maintenance tickets and staff update their status. | Java · JSP · PostgreSQL |
 
 <details>
@@ -49,6 +50,14 @@ I combined Elo ratings, recent form, head-to-head results and venue statistics t
 **Built with** &nbsp; `Python` `pandas` `XGBoost` `FastAPI` `Streamlit`
 
 </details>
+
+## Education
+
+| Qualification | Institution | Years |
+| --- | --- | --- |
+| BS Computer Science | COMSATS University Islamabad, Lahore Campus | 2024–2028 (expected) |
+| Intermediate (FSc) · A+ | Punjab College, Pattoki Campus | 2022–2024 |
+| Matriculation · A+ | Paragon Public High School, Pattoki | 2020–2022 |
 
 ## Certificates
 
