@@ -106,6 +106,17 @@ I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 
 ## GitHub activity
 
+[![GitHub dashboard with streaks, weekly activity, language breakdown, 3D calendar and personal milestones](https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/dashboard.svg)](https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/dashboard.svg)
+
+<details>
+<summary>How to read the dashboard</summary>
+
+The dashboard refreshes daily. Streaks count consecutive days with contributions on my public calendar. The current streak ends on the date shown. Taller blocks indicate higher activity. Weekly totals use the last 52 seven-day periods.
+
+Repository and language counts exclude forks and private repositories. Language percentages measure bytes of code. The trophies highlight personal milestones.
+
+</details>
+
 [![Animated contribution calendar with a green snake following active days](https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/activity.svg)](https://github.com/Abdullah-Saleem-141#js-contribution-activity)
 
 <details>
