@@ -6,6 +6,7 @@
 <a href="#certificates"><img alt="Certificates" src="https://img.shields.io/badge/Certificates-2563AB?style=for-the-badge"></a>
 <a href="#leadership"><img alt="Leadership" src="https://img.shields.io/badge/Leadership-6845AD?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/abdullah-saleem-141-/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-12659D?style=for-the-badge"></a>
+<a href="https://github.com/Abdullah-Saleem-141/Abdullah-Saleem-141/discussions/1"><img alt="Guestbook" src="https://img.shields.io/badge/Guestbook-5041A0?style=for-the-badge"></a>
 </p>
 
 Hi, I’m **Abdullah Saleem**, a computer science student at COMSATS Lahore. I’m working toward a career in AI and software engineering. My interests include machine learning, computer vision and full-stack web development.
@@ -133,6 +134,8 @@ Repository and language counts exclude forks and private repositories. Language 
 ### Ask me about
 
 Reproducing ML research, building REST APIs with Express or organizing student events at COMSATS Lahore.
+
+**What are you building?** [Sign my guestbook →](https://github.com/Abdullah-Saleem-141/Abdullah-Saleem-141/discussions/1) Share a project, suggest a collaboration or leave feedback. Comments are public.
 
 [Email me](mailto:abdullah.saleem20202@gmail.com) · [Instagram](https://www.instagram.com/abdullah__.saleem__/) · [X](https://x.com/Abdullah12177)
 
