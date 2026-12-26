@@ -46,19 +46,39 @@ I combined Elo ratings, recent form, head-to-head results and venue statistics t
 
 ## Certificates
 
-| Computer science & web development | Provider | Credential |
-| --- | --- | --- |
-| CS50's Introduction to Cybersecurity | Harvard CS50 | [View certificate](https://cs50.harvard.edu/certificates/5d12fed0-b301-498f-ae45-2fd0dc59c077) |
-| NumPy and Pandas Basics for Future Data Scientists | University of Michigan | [Verify on Coursera](https://coursera.org/verify/F0B28Z2LEZGU) |
-| WordPress | DigiSkills | [Verify ID](https://digiskills.pk/verify) · `VUVX6CXMK` |
+### Computer science & web development
+
+Select a card to enlarge it. The links below open the issuer’s verification page.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/cybersecurity.webp"><img width="32%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/cybersecurity.webp" alt="CS50’s Introduction to Cybersecurity"></a>
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/numpy-pandas.webp"><img width="32%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/numpy-pandas.webp" alt="NumPy and Pandas Basics for Future Data Scientists"></a>
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/wordpress.webp"><img width="32%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/wordpress.webp" alt="WordPress"></a>
+</p>
+
+<p align="center"><a href="https://cs50.harvard.edu/certificates/5d12fed0-b301-498f-ae45-2fd0dc59c077">Verify CS50 ↗</a> &nbsp; · &nbsp; <a href="https://coursera.org/verify/F0B28Z2LEZGU">Verify NumPy &amp; pandas ↗</a> &nbsp; · &nbsp; <a href="https://digiskills.pk/verify">Verify WordPress ↗</a> <code>VUVX6CXMK</code></p>
 
 <details>
-<summary><strong>Data tools, design & typing</strong></summary>
+<summary><strong>Data tools</strong> · Excel and Google Sheets</summary>
 
-- [Excel Skills for Business: Essentials](https://coursera.org/verify/THA3BT1CE87E) · Macquarie University
-- [Google Sheets](https://coursera.org/verify/339B1XXFJYHC) · Google Cloud
-- [Graphic Design](https://digiskills.pk/verify) · DigiSkills · `PCZX2Z7MK`
-- [Three-minute typing test](https://www.typing.com/student/verify#379824623-165144785) · Typing.com · 39 WPM at 97% accuracy
+<p align="center">
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/excel.webp"><img width="48%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/excel.webp" alt="Excel Skills for Business: Essentials"></a>
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/google-sheets.webp"><img width="48%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/google-sheets.webp" alt="Google Sheets"></a>
+</p>
+
+<p align="center"><a href="https://coursera.org/verify/THA3BT1CE87E">Verify Excel ↗</a> &nbsp; · &nbsp; <a href="https://coursera.org/verify/339B1XXFJYHC">Verify Google Sheets ↗</a></p>
+
+</details>
+
+<details>
+<summary><strong>Additional skills</strong> · Graphic design and typing</summary>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/design.webp"><img width="48%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/design.webp" alt="Graphic Design"></a>
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/typing.webp"><img width="48%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/typing.webp" alt="Three-minute typing test"></a>
+</p>
+
+<p align="center"><a href="https://digiskills.pk/verify">Verify Graphic Design ↗</a> <code>PCZX2Z7MK</code> &nbsp; · &nbsp; <a href="https://www.typing.com/student/verify#379824623-165144785">Verify typing ↗</a></p>
 
 </details>
 
@@ -70,13 +90,13 @@ After serving as Marketing Co-Lead, I became Marketing Director. I lead social m
 **Logistics Co-Lead · [ACM Technoverse 5.0](https://technoverse.cuilahore.edu.pk/)**  
 I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 
-<details>
-<summary><strong>ACM recognition · Two certificates of appreciation</strong></summary>
+### Certificates of appreciation · ACM Lahore
 
-- **Event Emperors** · Recognized for my contribution to the event team.
-- **Capture Crew** · Recognized for my contribution to the media team.
+<p align="center">
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/event-emperors.webp"><img width="48%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/event-emperors.webp" alt="ACM Event Emperors"></a>
+<a href="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/capture-crew.webp"><img width="48%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/certificates/capture-crew.webp" alt="ACM Capture Crew"></a>
+</p>
 
-</details>
 
 ## Toolkit
 
