@@ -1,0 +1,74 @@
+name: Profile activity
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-activity.yml']
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.repository == 'Abdullah-Saleem-141/Abdullah-Saleem-141' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Render public calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I - <<'PY'
+          from html.parser import HTMLParser
+          import base64, datetime, json, os, urllib.request
+          
+          class Grid(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if a.get('data-level') in ('0','1','2','3','4') and a.get('data-date'):
+                      days[datetime.date.fromisoformat(a['data-date'])] = int(a['data-level'])
+          
+          def build(days):
+              end = max(days)
+              start = end - datetime.timedelta(days=364+(end.weekday()+1)%7)
+              if len(days)<350:
+                  raise ValueError('Incomplete calendar')
+              parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 226"><rect width="1000" height="226" rx="20" fill="#0c132a"/>',
+                       '<style>text{font:16px monospace;fill:#9aeaff}@media(prefers-reduced-motion:reduce){.snake{display:none}}</style>',
+                       f'<text x="28" y="36">PUBLIC ACTIVITY / {end.isoformat()}</text>']
+              points=[]
+              active=0
+              for i in range(53):
+                  for j in range(7):
+                      d=start+datetime.timedelta(days=i*7+j)
+                      if d not in days: continue
+                      n=days[d]
+                      active+=int(n>0)
+                      x,y=30+i*17.8,62+j*18
+                      color=['#202e4b','#5144a6','#7866ec','#25bad8','#55ecc5'][n]
+                      parts.append(f'<rect x="{x:.1f}" y="{y}" width="14" height="14" rx="3" fill="{color}"/>')
+                      if n: points.append(f'{x+7:.1f},{y+7}')
+              parts.append(f'<text x="968" y="36" text-anchor="end">{active} ACTIVE DAYS</text>')
+              if len(points)>1:
+                  path='M'+' L'.join(points)+' Z'
+                  for i in reversed(range(8)):
+                      parts.append(f'<circle class="snake" fill="#abff77" opacity="{1-i/9:.2f}" r="{6-i*.48}"><animateMotion dur="32s" begin="{-1+i*.055:.3f}s" repeatCount="indefinite" path="{path}"/></circle>')
+              return ''.join(parts)+'</svg>'
+          
+          days={}
+          url='https://github.com/users/Abdullah-Saleem-141/contributions'
+          Grid().feed(urllib.request.urlopen(url,timeout=25).read().decode())
+          svg=build(days)
+          api='https://api.github.com/repos/Abdullah-Saleem-141/Abdullah-Saleem-141/contents/assets/activity.svg'
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'}
+          try:
+              previous=json.load(urllib.request.urlopen(urllib.request.Request(api,headers=headers),timeout=20))
+          except urllib.error.HTTPError as error:
+              if error.code!=404: raise
+              previous={'content':''}
+          if base64.b64decode(previous['content'])!=svg.encode():
+              body=dict(message='Refresh public activity calendar',content=base64.b64encode(svg.encode()).decode())
+              if 'sha' in previous: body['sha']=previous['sha']
+              req=urllib.request.Request(api,json.dumps(body).encode(),headers,method='PUT')
+              urllib.request.urlopen(req,timeout=25).close()
+          PY
