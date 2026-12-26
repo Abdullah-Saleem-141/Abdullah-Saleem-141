@@ -1,89 +1,82 @@
-# Abdullah Saleem
-
-### Computer Science Undergraduate | Artificial Intelligence & Software Development
-
-I am a Computer Science undergraduate at **COMSATS University Islamabad (Lahore Campus)** with a strong interest in Artificial Intelligence, Machine Learning, Data Science, and Software Development. I enjoy building practical projects, learning modern technologies, and applying software engineering principles to solve real-world problems.
-
----
+<h1 align="center">Abdullah Saleem</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=2E86C1&center=true&vCenter=true&width=600&lines=Hi,+I'm+Abdullah+Saleem;Computer+Science+Undergrad;AI+%26+Machine+Learning+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1400&color=139D96&center=true&vCenter=true&width=620&lines=Machine+learning+with+Python;Full-stack+development+with+JavaScript;Algorithm+visualization+with+Java" alt="Machine learning · Full-stack development · Algorithms">
+<br>
+<strong>BS Computer Science · COMSATS University Islamabad, Lahore Campus · 2028</strong>
+</p>
+<p align="center">
+<a href="#projects"><img alt="Projects" src="https://img.shields.io/badge/Projects-0F766E?style=for-the-badge"></a>
+<a href="#certificates"><img alt="Certificates" src="https://img.shields.io/badge/Certificates-2563AB?style=for-the-badge"></a>
+<a href="#leadership"><img alt="Leadership" src="https://img.shields.io/badge/Leadership-6845AD?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/abdullah-saleem-141-/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-12659D?style=for-the-badge"></a>
 </p>
 
-## About Me
+I like building software that makes a decision easier to understand. In **Maze Explorer**, you can watch two search algorithms choose their next step. In my **T20 predictor**, you can explore how team form and venue history shape a pre-match estimate.
 
-* Pursuing a Bachelor's degree in Computer Science at **COMSATS University Islamabad (Lahore Campus)**.
-* Passionate about Artificial Intelligence, Machine Learning, Data Science, and Software Engineering.
-* Experienced in developing academic and personal software projects.
-* Currently expanding my knowledge of Machine Learning, Deep Learning, Computer Vision, and Data Analysis.
-* Committed to writing clean, maintainable, and efficient code while continuously improving my technical and problem-solving skills.
-* Seeking opportunities to collaborate on open-source projects and innovative software solutions.
-* Career objective: To build impactful AI-powered applications and grow as an AI Engineer and Software Engineer.
+## Projects
 
----
+| Explore the code | What I built | Stack |
+| :--- | :--- | :--- |
+| [**Welly storefront**](https://github.com/Abdullah-Saleem-141/Web-Development-) | An online shop where users can browse products, sign in and place orders. | JavaScript · Express · MongoDB |
+| [**Maze Explorer**](https://github.com/Abdullah-Saleem-141/Maze-Explorer) | A visual comparison of breadth-first and depth-first search on a grid. | Java · JavaFX |
+| [**Hostel Complaint System**](https://github.com/Abdullah-Saleem-141/Hostel-Complain-System) | A shared portal where students submit maintenance tickets and staff update their status. | Java · JSP · PostgreSQL |
 
-## Technical Skills
+<details>
+<summary><strong>How does the T20 predictor work?</strong></summary>
 
-### Programming Languages
-![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%23CC2927.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+I combined Elo ratings, recent form, head-to-head results and venue statistics to estimate each team's chance of winning before the first ball. FastAPI serves the predictions and Streamlit displays the probabilities.
 
-### Libraries & Frameworks
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaFX](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+**Built with** &nbsp; `Python` `pandas` `XGBoost` `FastAPI` `Streamlit`
 
-### Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white) ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green) ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![SQL Server Management Studio](https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Antigravity](https://img.shields.io/badge/antigravity-000000?style=for-the-badge&logo=python&logoColor=white)
+</details>
 
+## Certificates
 
-### Areas of Interest
+| Computer science & web development | Provider | Credential |
+| --- | --- | --- |
+| CS50's Introduction to Cybersecurity | Harvard CS50 | [View certificate](https://cs50.harvard.edu/certificates/5d12fed0-b301-498f-ae45-2fd0dc59c077) |
+| NumPy and Pandas Basics for Future Data Scientists | University of Michigan | [Verify on Coursera](https://coursera.org/verify/F0B28Z2LEZGU) |
+| WordPress | DigiSkills | [Verify ID](https://digiskills.pk/verify) · `VUVX6CXMK` |
 
-* Artificial Intelligence
-* Machine Learning
-* Deep Learning
-* Computer Vision
-* Data Science
-* Software Development
+<details>
+<summary><strong>Data tools, design & typing</strong></summary>
 
----
+- [Excel Skills for Business: Essentials](https://coursera.org/verify/THA3BT1CE87E) · Macquarie University
+- [Google Sheets](https://coursera.org/verify/339B1XXFJYHC) · Google Cloud
+- [Graphic Design](https://digiskills.pk/verify) · DigiSkills · `PCZX2Z7MK`
+- [Three-minute typing test](https://www.typing.com/student/verify#379824623-165144785) · Typing.com · 39 WPM at 97% accuracy
 
-## Currently Learning
+</details>
 
-* Machine Learning
-* Deep Learning
-* Computer Vision
-* Data Structures & Algorithms
-* Data Analysis
-* Software Engineering Best Practices
+## Leadership
 
----
+**Marketing Director · Microsoft Learn Student Ambassadors, COMSATS Lahore**  
+I lead social media campaigns and coordinate student outreach for technical workshops and events.
 
-## 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdullah-Saleem-141&show_icons=true&theme=radical" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Saleem-141&layout=compact&theme=radical" height="150" alt="top languages"  />
-</div>
+**Logistics Co-Lead · ACM Technoverse 5.0**  
+I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 
----
+<details>
+<summary><strong>ACM recognition · Two certificates of appreciation</strong></summary>
 
-## Certifications
+- **Event Emperors** · Recognized for my contribution to the event team.
+- **Capture Crew** · Recognized for my contribution to the media team.
 
-| Certificate | Issued By | Credential |
-|-------------|-----------|------------|
-| CS50's Introduction to Cybersecurity | Harvard University (via edX) | [View Certificate](https://cs50.harvard.edu/certificates/5d12fed0-b301-498f-ae45-2fd0dc59c077) |
-| Google Sheets | Google Cloud (Coursera) | [View Certificate](https://coursera.org/verify/339B1XXFJYHC) |
+</details>
 
----
-## Connect With Me
+## Toolkit
 
-<div align="center">
-  <a href="mailto:abdullah.saleem20202@gmail.com">
-    <img src="https://img.shields.io/badge/email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/abdullah-saleem-04a434388/">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/abdullah__.saleem__/?hl=en">
-    <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://x.com/Abdullah12177">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" alt="Twitter">
-  </a>
-</div>
+**Machine learning** &nbsp; `Python` `NumPy` `pandas` `scikit-learn` `XGBoost`  
+**Web & databases** &nbsp; `JavaScript` `Node.js` `Express` `MongoDB` `SQL`  
+**Software development** &nbsp; `Java` `C++` `JavaFX` `Git`
+
+<details>
+<summary><strong>Explore my GitHub activity</strong></summary>
+
+[Recent contributions](https://github.com/Abdullah-Saleem-141#js-contribution-activity) · [Java repositories](https://github.com/Abdullah-Saleem-141?tab=repositories&language=java)
+
+</details>
+
+<p align="center">
+<a href="https://github.com/Abdullah-Saleem-141?tab=repositories"><strong>Browse public repositories →</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/abdullah-saleem-141-/">Connect on LinkedIn</a>
+</p>
