@@ -11,12 +11,15 @@
 <a href="https://www.linkedin.com/in/abdullah-saleem-141-/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-12659D?style=for-the-badge"></a>
 </p>
 
-I like building software that makes a decision easier to understand. In **Maze Explorer**, you can watch two search algorithms choose their next step. In my **T20 predictor**, you can explore how team form and venue history shape a pre-match estimate.
+Hi, I’m **Abdullah Saleem**, a computer science student at COMSATS Lahore. I’m working toward a career in AI and software engineering. My interests include machine learning, computer vision and full-stack web development.
+
+Outside the classroom, I lead marketing for the MLSA student community and help organize campus technology events.
 
 ## Projects
 
 | Explore the code | What I built | Stack |
 | :--- | :--- | :--- |
+| [**Chronic kidney disease classification**](https://github.com/Abdullah-Saleem-141/CKD-Reproduction-Public) | Reproduced a published ML study and investigated why some results differed across 357 comparisons. | Python · scikit-learn · Flask |
 | [**Welly storefront**](https://github.com/Abdullah-Saleem-141/Web-Development-) | An online shop where users can browse products, sign in and place orders. | JavaScript · Express · MongoDB |
 | [**Maze Explorer**](https://github.com/Abdullah-Saleem-141/Maze-Explorer) | A visual comparison of breadth-first and depth-first search on a grid. | Java · JavaFX |
 | [**Hostel Complaint System**](https://github.com/Abdullah-Saleem-141/Hostel-Complain-System) | A shared portal where students submit maintenance tickets and staff update their status. | Java · JSP · PostgreSQL |
@@ -50,10 +53,10 @@ I combined Elo ratings, recent form, head-to-head results and venue statistics t
 
 ## Leadership
 
-**Marketing Director · Microsoft Learn Student Ambassadors, COMSATS Lahore**  
-I lead social media campaigns and coordinate student outreach for technical workshops and events.
+**Marketing Director · [Microsoft Learn Student Ambassadors](https://mlsa-website-cuilahore.vercel.app/), COMSATS Lahore**  
+After serving as Marketing Co-Lead, I became Marketing Director. I lead social media campaigns and coordinate student outreach for technical workshops and events.
 
-**Logistics Co-Lead · ACM Technoverse 5.0**  
+**Logistics Co-Lead · [ACM Technoverse 5.0](https://technoverse.cuilahore.edu.pk/)**  
 I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 
 <details>
