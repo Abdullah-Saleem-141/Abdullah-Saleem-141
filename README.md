@@ -116,9 +116,21 @@ I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 
 ## Toolkit
 
-**Machine learning** &nbsp; `Python` `NumPy` `pandas` `scikit-learn` `XGBoost`  
-**Web & databases** &nbsp; `JavaScript` `Node.js` `Express` `MongoDB` `SQL`  
-**Software development** &nbsp; `Java` `C++` `JavaFX` `Git`
+**Machine learning**
+
+<img width="850" alt="Python, NumPy, pandas, scikit-learn, XGBoost, Streamlit" src="assets/toolkit/ml.png">
+
+**Web development**
+
+<img width="850" alt="HTML5, CSS3, JavaScript, Node.js, Express, Flask, FastAPI" src="assets/toolkit/web.png">
+
+**Databases**
+
+<img width="850" alt="MongoDB, SQL Server, PostgreSQL, SQLite" src="assets/toolkit/database.png">
+
+**Software development**
+
+<img width="850" alt="Java and JavaFX, C++, Git, GitHub, VS Code, Postman" src="assets/toolkit/tools.png">
 
 ## GitHub activity
 
