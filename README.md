@@ -116,21 +116,7 @@ I helped coordinate event logistics for the COMSATS Lahore ACM Student Chapter.
 
 ## Toolkit
 
-**Machine learning**
-
-<img width="850" alt="Python, NumPy, pandas, scikit-learn, XGBoost, Streamlit" src="assets/toolkit/ml.png">
-
-**Web development**
-
-<img width="850" alt="HTML5, CSS3, JavaScript, Node.js, Express, Flask, FastAPI" src="assets/toolkit/web.png">
-
-**Databases**
-
-<img width="850" alt="MongoDB, SQL Server, PostgreSQL, SQLite" src="assets/toolkit/database.png">
-
-**Software development**
-
-<img width="850" alt="Java and JavaFX, C++, Git, GitHub, VS Code, Postman" src="assets/toolkit/tools.png">
+<p><a href="https://abdullahsaleem141.vercel.app/work-ckd.html"><img width="100%" align="top" alt="Machine learning — Python, NumPy, pandas, scikit-learn, XGBoost, Streamlit" src="assets/toolkit/ml.png"></a><a href="https://abdullahsaleem141.vercel.app/work-welly.html"><img width="100%" align="top" alt="Web development — HTML5, CSS3, JavaScript, Node.js, Express, Flask, FastAPI" src="assets/toolkit/web.png"></a><a href="https://abdullahsaleem141.vercel.app/work-rent.html"><img width="100%" align="top" alt="Databases — MongoDB, SQL Server, PostgreSQL, SQLite" src="assets/toolkit/database.png"></a><a href="https://abdullahsaleem141.vercel.app/work-hostel.html"><img width="100%" align="top" alt="Software and tools — Java and JavaFX, C++, Git, GitHub, VS Code, Postman" src="assets/toolkit/tools.png"></a></p>
 
 ## GitHub activity
 
