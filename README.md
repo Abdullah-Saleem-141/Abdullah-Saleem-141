@@ -7,6 +7,7 @@
 <a href="#leadership"><img alt="Leadership" src="https://img.shields.io/badge/Leadership-6845AD?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/abdullah-saleem-141-/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-12659D?style=for-the-badge"></a>
 <a href="https://github.com/Abdullah-Saleem-141/Abdullah-Saleem-141/discussions/1"><img alt="Guestbook" src="https://img.shields.io/badge/Guestbook-5041A0?style=for-the-badge"></a>
+<a href="https://github.com/Abdullah-Saleem-141/Abdullah-Saleem-141/raw/refs/heads/main/assets/Abdullah_Saleem_CS_Internship.pdf"><img alt="Download resume PDF" src="https://img.shields.io/badge/Resume_PDF-106357?style=for-the-badge"></a>
 </p>
 
 <img align="right" width="32%" src="https://raw.githubusercontent.com/Abdullah-Saleem-141/Abdullah-Saleem-141/main/assets/neural-robot.svg" alt="A robot programming at a laptop beneath a glowing neural network">
