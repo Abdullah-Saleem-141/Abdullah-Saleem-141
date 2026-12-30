@@ -63,10 +63,41 @@ jobs:
           from urllib.parse import quote
           from itertools import groupby
           
+          class RateLimitDeferred(Exception):
+              pass
+
+          # Respect primary reset and secondary retry delays; keep retries within the job budget.
+          import time, urllib.error
+          retry_deadline=time.monotonic()+70
+
           def public(path):
-              req=urllib.request.Request('https://api.github.com/'+path,headers={'User-Agent':'public-profile-calendar'})
-              with urllib.request.urlopen(req,timeout=15) as response:
-                  return json.load(response)
+              headers={'User-Agent':'public-profile-calendar',
+                       'Accept':'application/vnd.github+json',
+                       'Authorization':'Bearer '+os.environ['GH_TOKEN']}
+              req=urllib.request.Request('https://api.github.com/'+path,headers=headers)
+              for attempt in range(2):
+                  try:
+                      with urllib.request.urlopen(req,timeout=15) as response:
+                          return json.load(response)
+                  except urllib.error.HTTPError as error:
+                      detail=error.read(4096).decode('utf-8','replace').lower()
+                      remaining=error.headers.get('X-RateLimit-Remaining')
+                      retry_after=error.headers.get('Retry-After')
+                      limited=error.code==429 or (error.code==403 and
+                          (remaining=='0' or retry_after is not None or 'rate limit' in detail or 'abuse detection' in detail))
+                      if not limited:
+                          raise
+                      delay=60
+                      if retry_after:
+                          try: delay=max(1,int(retry_after)+1)
+                          except ValueError: pass
+                      if remaining=='0':
+                          try: delay=max(delay if retry_after else 1,int(error.headers['X-RateLimit-Reset'])-time.time()+1)
+                          except (ValueError,TypeError): pass
+                      if attempt or time.monotonic()+delay>retry_deadline:
+                          raise RateLimitDeferred() from error
+                      print(f'GitHub API rate limit: waiting {delay:.0f} seconds before one retry.')
+                      time.sleep(delay)
           
           def statistics():
               user='Abdullah-Saleem-141'
@@ -169,5 +200,10 @@ jobs:
                   urllib.request.urlopen(req,timeout=25).close()
           
           publish('activity.svg',build(days))
-          publish('dashboard.svg',dashboard(days,*statistics()))
+          try:
+              updated_dashboard=dashboard(days,*statistics())
+          except RateLimitDeferred:
+              print('::warning::GitHub API still rate-limited; retained previous dashboard. Next scheduled run will retry.')
+          else:
+              publish('dashboard.svg',updated_dashboard)
           PY
